@@ -1,0 +1,383 @@
+body {
+    background-color: black;
+    max-width: 450px;
+    margin: 0;
+    font-family: Inter;
+}
+
+.color-container {
+  background: linear-gradient(to bottom, #ca70c6, #9662d4);
+  color: #ebceff;
+  width: 100%;
+  max-width: 450px;
+  height: 50%;
+  left: 50%;
+  top: 20%;
+  transform: translate(-50%, -50%);
+  position: fixed;
+  border-bottom-left-radius: 27px;
+  border-bottom-right-radius: 27px;
+  max-height: 370px;
+}
+
+.timer {
+    font-family: Inter;
+    text-align: center;
+    margin-top: 20%;
+    font-size: 12vw;
+}
+
+.pool {
+    font-family: Inter;
+    background-color: rgb(10, 10, 10, 0.3);
+    border: none;
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+    border-radius: 25px;
+    width: 100px;
+    height: 40px;
+}
+
+/* ===== ТОЛЬКО НОВЫЕ ЭЛЕМЕНТЫ ===== */
+
+/* отступ чтобы контент не залезал под карточку */
+.below-card {
+    padding-top: 52vw;
+    padding-bottom: 40px;
+}
+
+/* строка кошелька внутри карточки */
+.wallet-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px 0;
+    margin-top: 55%;
+    position: absolute;
+    left: 50%;
+    top: 20%;
+    transform: translate(-50%, -50%);
+}
+
+#wallet-info {
+    font-family: Inter;
+    font-size: 11px;
+    color: rgba(235,206,255,0.75);
+    font-weight: 600;
+}
+
+#ton-connect {
+    width: 150px;
+    flex-shrink: 0;
+}
+
+#total-pool {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 800;
+    color: white;
+    white-space: nowrap;
+    margin: 0;
+}
+
+/* кнопка claim */
+#claim-button {
+    font-family: Inter;
+    display: block;
+    width: calc(100% - 32px);
+    margin: 16px 16px 0;
+    padding: 14px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+}
+#claim-button:active:not(:disabled) { transform: scale(0.98); }
+#claim-button:disabled {
+    background: #1a1a1a;
+    color: #444;
+    cursor: not-allowed;
+}
+
+/* users */
+.users {
+    padding: 16px 16px 8px;
+}
+
+.section-label {
+    font-family: Inter;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.user-container {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 16px;
+    padding: 12px 8px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    position: relative;
+}
+
+.user-container:first-child {
+    border-color: rgba(55, 52, 55, 0.4);
+}
+
+.rank-badge {
+    position: absolute;
+    top: 7px; left: 8px;
+    font-size: 10px;
+}
+
+.user-container img {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    background: #222;
+}
+
+.user-container .name {
+    font-family: Inter;
+    font-size: 10px;
+    font-weight: 600;
+    color: #ccc;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+    margin: 0;
+}
+
+.user-container .win {
+    font-family: Inter;
+    font-size: 11px;
+    font-weight: 800;
+    color: #363636;
+    margin: 0;
+}
+
+/* leaderboard */
+.leaderboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px 8px;
+}
+
+#refresh-leaders {
+    font-family: Inter;
+    background: none;
+    border: 1px solid #222;
+    border-radius: 8px;
+    color: #555;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 11px;
+    cursor: pointer;
+}
+#refresh-leaders:hover { border-color: #ffffff; color: #ffffff; }
+
+#leaders-list {
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.leader {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    border: 1px solid #1e1e1e;
+    border-radius: 16px;
+    padding: 11px 13px;
+    animation: slideIn 0.3s ease both;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.leader-rank {
+    font-family: Inter;
+    font-size: 11px;
+    font-weight: 800;
+    color: #ffffff;
+    min-width: 20px;
+    text-align: center;
+}
+
+.leader-name {
+    font-family: Inter;
+    flex: 1;
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.leader-amount {
+    font-family: Inter;
+    font-size: 13px;
+    font-weight: 800;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.loading {
+    font-family: Inter;
+    text-align: center;
+    color: #444;
+    font-size: 13px;
+    padding: 30px 0;
+}
+
+/* toast */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(16px);
+    padding: 11px 20px;
+    border-radius: 50px;
+    font-family: Inter;
+    font-size: 13px;
+    font-weight: 700;
+    z-index: 9999;
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    pointer-events: none;
+    max-width: 90vw;
+    text-align: center;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.toast-success { background: #ffffff; color: #000000; }
+.toast-error   { background: #ff5555; color: #fff; }
+
+/* timer flash при +2 мин */
+@keyframes timerFlash {
+    0%   { opacity: 1; }
+    25%  { opacity: 0.3; }
+    50%  { opacity: 1; }
+    75%  { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+.timer-flash { animation: timerFlash 0.8s ease; }
+
+/* ===== МОЯ ПОЗИЦИЯ ===== */
+#my-position-card {
+    margin: 16px 16px 0;
+    background: rgba(148, 148, 148, 0.12);
+    border: 1.5px solid rgba(39, 37, 38, 0.35);
+    border-radius: 18px;
+    padding: 14px 16px;
+    display: none; /* показываем только когда кошелёк подключён */
+}
+
+.my-pos-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.my-pos-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.my-pos-badge {
+    font-family: Inter;
+    font-size: 22px;
+    font-weight: 900;
+    color: #ffffff;
+    min-width: 36px;
+    text-align: center;
+    line-height: 1;
+}
+
+.my-pos-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.my-pos-label {
+    font-family: Inter;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #666;
+}
+
+.my-pos-name {
+    font-family: Inter;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ccc;
+}
+
+.my-pos-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+
+.my-pos-prize {
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 900;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.my-pos-prize-label {
+    font-family: Inter;
+    font-size: 10px;
+    color: #555;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.my-pos-contributed {
+    font-family: Inter;
+    font-size: 11px;
+    color: #777;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(202,112,198,0.15);
+}
+
+@media screen and (min-width: 451px) and (max-width: 3000px) {
+body {
+    display: none;
+}
+    
+}

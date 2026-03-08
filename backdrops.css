@@ -1,0 +1,299 @@
+.satin-gold {
+    background: linear-gradient(to bottom, #bf9b47, #8d7739);
+    color: #fee4a9;
+}
+
+.silver-blue {
+    background: linear-gradient(to bottom, #80a4b8, #607c91);
+    color: #c9e4f4;
+}
+
+.copper {
+    background: linear-gradient(to bottom, #d08656, #9d6531);
+    color: #f4d8be;
+}
+
+.pacific-green {
+    background: linear-gradient(to bottom, #6fc793, #3b9c84);
+    color: #c6fff0;
+}
+
+.sapphire {
+    background: linear-gradient(to bottom, #58a3c8, #5379c2);
+    color: #c1deff;
+}
+
+.battleship-grey {
+    background: linear-gradient(to bottom, #8c8c85, #6c6c66);
+    color: #cfcec4;
+}
+
+.cyberpunk {
+    background: linear-gradient(to bottom, #858ff3, #865fd3);
+    color: #e0d9ff;
+}
+
+.cobalt-blue {
+    background: linear-gradient(to bottom, #6088cf, #5162b8);
+    color: #c2d3f5;
+}
+
+.rosewood {
+    background: linear-gradient(to bottom, #b77a77, #814c52);
+    color: #edcacd;
+}
+
+.turquoise {
+    background: linear-gradient(to bottom, #5ec0b8, #3d928e);
+    color: #bdf8f2;
+}
+
+.jade-green {
+    background: linear-gradient(to bottom, #55c49c, #3b9977);
+    color: #befee7;
+}
+
+.ivory-white {
+    background: linear-gradient(to bottom, #bab6b1, #a19d97);
+    color: #f5f4f2;
+}
+
+.electric-purple {
+    background: linear-gradient(to bottom, #ca70c6, #9662d4);
+    color: #ebceff;
+}
+
+.aquamarine {
+    background: linear-gradient(to bottom, #60b195, #46abb4);
+    color: #c7fdfe;
+}
+
+.grape {
+    background: linear-gradient(to bottom, #9d74c1, #794da0);
+    color: #e0bdfe;
+}
+
+.pure-gold {
+    background: linear-gradient(to bottom, #ccab41, #987b32);
+    color: #ffe5ab;
+}
+
+.desert-sand {
+    background: linear-gradient(to bottom, #b39f82, #7e735b);
+    color: #f2e5cd;
+}
+
+.english-violet {
+    background: linear-gradient(to bottom, #b186bb, #875a91);
+    color: #e6c7ed;
+}
+
+.platinum {
+    background: linear-gradient(to bottom, #b2aea7, #88847e);
+    color: #e9e7e2;
+}
+
+.strawberry {
+    background: linear-gradient(to bottom, #dd8e6f, #b75a60);
+    color: #ffd3d3;
+}
+
+.azure-blue {
+    background: linear-gradient(to bottom, #5db1cb, #448bab);
+    color: #b5ecff;
+}
+
+.malachite {
+    background: linear-gradient(to bottom, #95b457, #3d9755);
+    color: #c2efbe;
+}
+
+.dark-lilac {
+    background: linear-gradient(to bottom, #b17da5, #8c577a);
+    color: #f0c4e2;
+}
+
+.sky-blue {
+    background: linear-gradient(to bottom, #58b4c8, #538bc2);
+    color: #cde8fd;
+}
+
+.carrot-juice {
+    background: linear-gradient(to bottom, #db9867, #c76f4f);
+    color: #ffd7ca;
+}
+
+.mint-green {
+    background: linear-gradient(to bottom, #7ecb82, #459e5a);
+    color: #bdffcc;
+}
+
+.steel-grey {
+    background: linear-gradient(to bottom, #97a2ac, #63727c);
+    color: #dfe4e8;
+}
+
+.fandango {
+    background: linear-gradient(to bottom, #e28ab6, #a4588b);
+    color: #ffc7eb;
+}
+
+.lavender {
+    background: linear-gradient(to bottom, #b789e4, #8a5abc);
+    color: #e8d1ff;
+}
+
+.hunter-green {
+    background: linear-gradient(to bottom, #8fae78, #4b825b);
+    color: #d8f5de;
+}
+
+.coral-red {
+    background: linear-gradient(to bottom, #da896b, #c4654f);
+    color: #ffd9d2;
+}
+
+.navy-blue {
+    background: linear-gradient(to bottom, #6c9edd, #5c6ec9);
+    color: #d3e1ff;
+}
+
+.burgundy {
+    background: linear-gradient(to bottom, #a35e66, #6d414a);
+    color: #e7bcc0;
+}
+
+.pistachio {
+    background: linear-gradient(to bottom, #97b07c, #5c814c);
+    color: #d9f2c9;
+}
+
+.pine-green {
+    background: linear-gradient(to bottom, #6ba97c, #3e7970);
+    color: #d8f5e5;
+}
+
+.onyx-black {
+    background: linear-gradient(to bottom, #4d5254, #313638);
+    color: #a9abad;
+}
+
+.caramel {
+    background: linear-gradient(to bottom, #d09932, #b77431);
+    color: #ffd9b3;
+}
+
+.shamrock-green {
+    background: linear-gradient(to bottom, #8ab163, #559345);
+    color: #d5fbc8;
+}
+
+.orange {
+    background: linear-gradient(to bottom, #d19a3a, #c06f47);
+    color: #ffe1c3;
+}
+
+.midnight-blue {
+    background: linear-gradient(to bottom, #5c6985, #354057);
+    color: #bfcce0;
+}
+
+.amber {
+    background: linear-gradient(to bottom, #dab345, #b1802a);
+    color: #ffedc7;
+}
+
+.french-blue {
+    background: linear-gradient(to bottom, #5c9bc4, #37739a);
+    color: #c1e3f9;
+}
+
+.light-olive {
+    background: linear-gradient(to bottom, #c2af64, #887e45);
+    color: #f5ebbc;
+}
+
+.lemongrass {
+    background: linear-gradient(to bottom, #aeb85a, #559345);
+    color: #d8f2c2;
+}
+
+.indigo-dye {
+    background: linear-gradient(to bottom, #537991, #416479);
+    color: #c2dcee;
+}
+
+.chestnut {
+    background: linear-gradient(to bottom, #be6f54, #994838);
+    color: #fec6b9;
+}
+
+.khaki-green {
+    background: linear-gradient(to bottom, #adb070, #6b7d54);
+    color: #d3e6bb;
+}
+
+.purple {
+    background: linear-gradient(to bottom, #ae6cae, #844784);
+    color: #f3cbf3;
+}
+
+.chocolate {
+    background: linear-gradient(to bottom, #a46e58, #74443b);
+    color: #e4b6ac;
+}
+
+.emerald {
+    background: linear-gradient(to bottom, #78c585, #42a171);
+    color: #b9f9d9;
+}
+
+.pacific-cyan {
+    background: linear-gradient(to bottom, #5abea6, #3d95ba);
+    color: #b6efff;
+}
+
+.electric-indigo {
+    background: linear-gradient(to bottom, #a980f3, #5b62d8);
+    color: #d8d8ff;
+}
+
+.moonstone {
+    background: linear-gradient(to bottom, #7eb1b4, #588390);
+    color: #daf5fd;
+}
+
+.persimmon {
+    background: linear-gradient(to bottom, #e7a75a, #c5675f);
+    color: #ffe4d7;
+}
+
+.black {
+    background: linear-gradient(to bottom, #363738, #0e0f0f);
+    color: #8c8f91;
+}
+
+.raspberry {
+    background: linear-gradient(to bottom, #e07b85, #b65980);
+    color: #ffd6e6;
+}
+
+.mystic-pearl {
+    background: linear-gradient(to bottom, #d08b6d, #b05770);
+    color: #fedde0;
+}
+
+.neon-blue {
+    background: linear-gradient(to bottom, #7596f9, #6862e4);
+    color: #cfddff;
+}
+
+.roman-silver {
+    background: linear-gradient(to bottom, #a3a8b5, #7c808a);
+    color: #dadfe2;
+}
+
+.cappuccino {
+    background: linear-gradient(to bottom, #b1907e, #7c6356);
+    color: #ebd4c8;
+}

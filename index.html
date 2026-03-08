@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script src="https://telegram.org/js/telegram-web-app.js?2"></script>
+<script src="https://unpkg.com/@tonconnect/ui@latest/dist/tonconnect-ui.min.js"></script>
+<script src="https://unpkg.com/@tonconnect/ui@2.0.0-beta.3/dist/tonconnect-ui.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<title>CapsGift</title>
+<script type="module" src="script/script.js"></script>
+<script type="module" src="script/themes.js"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="backdrops.css">
+</head>
+<body>
+
+<!-- ФИКСИРОВАННАЯ КАРТОЧКА -->
+<div class="color-container" id="colorContainer">
+  <div class="wallet-row">
+  <center>
+    <div id="ton-connect"></div>
+  </center>
+  </div>
+  <center>
+    <div class="pool">
+      <p style="text-align: center; margin-top: 10px; position: absolute; margin-left: 15px;" id="total-pool">0 TON</p>
+    </div>
+  </center>
+  <div class="timer" id="timerDisplay">
+    <span class="hour" id="hours">00</span>:<span style="margin-left: 1px;" class="minute" id="minutes">00</span>:<span style="margin-left: 1px;" class="second" id="seconds">00</span>
+  </div>
+</div>
+
+<!-- КОНТЕНТ -->
+<div style="margin-top: 150px;" class="below-card">
+
+  <!-- МОЯ ПОЗИЦИЯ (только когда кошелёк подключён) -->
+  <div id="my-position-card">
+    <div class="my-pos-row">
+      <div class="my-pos-left">
+        <div class="my-pos-badge" id="my-rank-badge">#–</div>
+        <div class="my-pos-info">
+          <span class="my-pos-label">Твоя позиция</span>
+          <span class="my-pos-name" id="my-pos-name">–</span>
+        </div>
+      </div>
+      <div class="my-pos-right">
+        <span class="my-pos-prize" id="my-prize-ton">– TON</span>
+        <span class="my-pos-prize-label">твой выигрыш</span>
+      </div>
+    </div>
+    <div class="my-pos-contributed">
+      Внесено: <strong id="my-contributed">0 TON</strong> &nbsp;·&nbsp; Транзакций: <strong id="my-tx-count">0</strong>
+    </div>
+  </div>
+
+  <!-- CLAIM -->
+  <button id="claim-button">Send 0.1 TON</button>
+
+  <!-- LEADERBOARD -->
+  <div class="leaderboard-header">
+    <span class="section-label" style="margin:0">Leaderboard</span>
+    <button id="refresh-leaders">↻ Refresh</button>
+  </div>
+  <div id="leaders-list">
+    <div class="loading">Loading…</div>
+  </div>
+
+</div>
+
+</body>
+</html>
